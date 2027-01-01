@@ -1,0 +1,8 @@
+{
+  "name": "Crème & Crumb Artisan Bakery",
+  "description": "Handcrafted artisan sourdough, French viennoiserie, and bespoke celebration cakes made fresh daily with slow fermentation and pure Normandy butter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
